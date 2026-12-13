@@ -1,0 +1,28 @@
+# NEOSLAV 2099 - cybernetic night vision (Paper 1.21.4 / Skript 2.16)
+# Enabled by default; players can opt out with /nv.
+function neoNightVision(p: player):
+    set {_u} to uuid of {_p}
+    if {neo.nv.disabled::%{_u}%} is not true:
+        execute console command "minecraft:effect give %name of {_p}% minecraft:night_vision infinite 0 true"
+
+on join:
+    neoNightVision(player)
+
+on respawn:
+    wait 2 ticks
+    if player is online:
+        neoNightVision(player)
+
+command /nv:
+    aliases: /nightvision
+    executable by: players
+    trigger:
+        set {_u} to uuid of player
+        if {neo.nv.disabled::%{_u}%} is true:
+            delete {neo.nv.disabled::%{_u}%}
+            neoNightVision(player)
+            send "&bNEOSLAV &8| &aNoktowizja włączona."
+        else:
+            set {neo.nv.disabled::%{_u}%} to true
+            execute console command "minecraft:effect clear %name of player% minecraft:night_vision"
+            send "&bNEOSLAV &8| &cNoktowizja wyłączona."
