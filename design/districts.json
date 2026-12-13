@@ -1,0 +1,249 @@
+[
+  {
+    "id": 1,
+    "code": "PL",
+    "country": "Polska",
+    "district": "Wawel-9",
+    "inspiration": "Smok wawelski / krakowskie sukiennice",
+    "enemy": "Dron Smoka",
+    "boss": "SMOK WAWEL-9",
+    "arrival": [
+      -120,
+      64,
+      -140
+    ],
+    "arena": [
+      -120,
+      64,
+      -104
+    ]
+  },
+  {
+    "id": 2,
+    "code": "CZ",
+    "country": "Czechy",
+    "district": "GolemNet",
+    "inspiration": "Praski golem (folklor żydowski Pragi) / secesja",
+    "enemy": "Jednostka Golem",
+    "boss": "GOLEM-01",
+    "arrival": [
+      -40,
+      64,
+      -140
+    ],
+    "arena": [
+      -40,
+      64,
+      -104
+    ]
+  },
+  {
+    "id": 3,
+    "code": "SK",
+    "country": "Słowacja",
+    "district": "Tatry Grid",
+    "inspiration": "Jánošík / drewniana architektura Karpat",
+    "enemy": "Zbojnik Danych",
+    "boss": "JANOSIK.EXE",
+    "arrival": [
+      40,
+      64,
+      -140
+    ],
+    "arena": [
+      40,
+      64,
+      -104
+    ]
+  },
+  {
+    "id": 4,
+    "code": "UA",
+    "country": "Ukraina",
+    "district": "Dnipro Neon",
+    "inspiration": "Mawka z folkloru ukraińskiego / wyszywanka",
+    "enemy": "Dron Mawki",
+    "boss": "MAWKA-7",
+    "arrival": [
+      120,
+      64,
+      -140
+    ],
+    "arena": [
+      120,
+      64,
+      -104
+    ]
+  },
+  {
+    "id": 5,
+    "code": "BY",
+    "country": "Białoruś",
+    "district": "Polesie-404",
+    "inspiration": "Łazawik / bagna Polesia i ornamenty",
+    "enemy": "Widmo Polesia",
+    "boss": "LAZAWIK-404",
+    "arrival": [
+      -120,
+      64,
+      -60
+    ],
+    "arena": [
+      -120,
+      64,
+      -24
+    ]
+  },
+  {
+    "id": 6,
+    "code": "RU",
+    "country": "Rosja",
+    "district": "Boreal Node",
+    "inspiration": "Kościej / ludowe baśnie i drewniane wieże",
+    "enemy": "Straznik Koscieja",
+    "boss": "KOSCHEI-0",
+    "arrival": [
+      120,
+      64,
+      -60
+    ],
+    "arena": [
+      120,
+      64,
+      -24
+    ]
+  },
+  {
+    "id": 7,
+    "code": "SI",
+    "country": "Słowenia",
+    "district": "Triglav Arc",
+    "inspiration": "Zlatorog / Alpy Julijskie",
+    "enemy": "Dron Zlatoroga",
+    "boss": "ZLATOROG-X",
+    "arrival": [
+      -120,
+      64,
+      20
+    ],
+    "arena": [
+      -120,
+      64,
+      56
+    ]
+  },
+  {
+    "id": 8,
+    "code": "HR",
+    "country": "Chorwacja",
+    "district": "Adria Neon",
+    "inspiration": "Mora / adriatyckie kamienne miasta",
+    "enemy": "Widmo Mory",
+    "boss": "MORA-9",
+    "arrival": [
+      120,
+      64,
+      20
+    ],
+    "arena": [
+      120,
+      64,
+      56
+    ]
+  },
+  {
+    "id": 9,
+    "code": "BA",
+    "country": "Bośnia i Hercegowina",
+    "district": "Mostar Mesh",
+    "inspiration": "Wile / Stari Most i wielokulturowe dziedzictwo",
+    "enemy": "Widmo Wili",
+    "boss": "VILA-MESH",
+    "arrival": [
+      -120,
+      64,
+      100
+    ],
+    "arena": [
+      -120,
+      64,
+      136
+    ]
+  },
+  {
+    "id": 10,
+    "code": "RS",
+    "country": "Serbia",
+    "district": "Dunav Core",
+    "inspiration": "Zmaj / naddunajskie twierdze",
+    "enemy": "Dron Zmaja",
+    "boss": "ZMAJ-CORE",
+    "arrival": [
+      -40,
+      64,
+      100
+    ],
+    "arena": [
+      -40,
+      64,
+      136
+    ]
+  },
+  {
+    "id": 11,
+    "code": "ME",
+    "country": "Czarnogóra",
+    "district": "Lovcen Vault",
+    "inspiration": "Wile / góry Lovćen i kamienne domy",
+    "enemy": "Straznik Lovcen",
+    "boss": "VILA-VAULT",
+    "arrival": [
+      40,
+      64,
+      100
+    ],
+    "arena": [
+      40,
+      64,
+      136
+    ]
+  },
+  {
+    "id": 12,
+    "code": "MK",
+    "country": "Macedonia Północna",
+    "district": "Ohrid Pulse",
+    "inspiration": "Samowiły / jezioro Ochrydzkie i ceramika",
+    "enemy": "Widmo Jeziora",
+    "boss": "SAMOVILA-PULSE",
+    "arrival": [
+      120,
+      64,
+      100
+    ],
+    "arena": [
+      120,
+      64,
+      136
+    ]
+  },
+  {
+    "id": 13,
+    "code": "BG",
+    "country": "Bułgaria",
+    "district": "Kukeri Zero",
+    "inspiration": "Kukeri i samodiwy / maski obrzędowe",
+    "enemy": "Dron Maski",
+    "boss": "KUKER-ZERO",
+    "arrival": [
+      -40,
+      64,
+      20
+    ],
+    "arena": [
+      -40,
+      64,
+      56
+    ]
+  }
+]

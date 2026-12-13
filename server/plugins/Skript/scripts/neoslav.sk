@@ -1,0 +1,502 @@
+# NEOSLAV 2099 | Paper 1.21.4 + Skript 2.16.x
+# Persistent variables are stored by Skript. No addons required.
+on load:
+    set {neo.world} to "world"
+    set {neo.max} to 13
+    set {neo.d::1::name} to "Wawel-9"
+    set {neo.d::1::country} to "Polska"
+    set {neo.d::1::mob} to "Dron Smoka"
+    set {neo.d::1::boss} to "SMOK WAWEL-9"
+    set {neo.d::1::lore} to "Smok wawelski / krakowskie sukiennice"
+    set {neo.d::1::x} to -120
+    set {neo.d::1::z} to -140
+    set {neo.d::1::az} to -104
+    set {neo.d::1::story} to "W piecach Wawelu korporacja odpaliła smoczy rdzeń. Odetnij jego drony, zanim energia pochłonie rynek."
+    set {neo.d::2::name} to "GolemNet"
+    set {neo.d::2::country} to "Czechy"
+    set {neo.d::2::mob} to "Jednostka Golem"
+    set {neo.d::2::boss} to "GOLEM-01"
+    set {neo.d::2::lore} to "Praski golem (folklor żydowski Pragi) / secesja"
+    set {neo.d::2::x} to -40
+    set {neo.d::2::z} to -140
+    set {neo.d::2::az} to -104
+    set {neo.d::2::story} to "Praski automat przejął protokół ochrony pamięci. Archiwum odzyskasz po pokonaniu jego żelaznej straży."
+    set {neo.d::3::name} to "Tatry Grid"
+    set {neo.d::3::country} to "Słowacja"
+    set {neo.d::3::mob} to "Zbojnik Danych"
+    set {neo.d::3::boss} to "JANOSIK.EXE"
+    set {neo.d::3::lore} to "Jánošík / drewniana architektura Karpat"
+    set {neo.d::3::x} to 40
+    set {neo.d::3::z} to -140
+    set {neo.d::3::az} to -104
+    set {neo.d::3::story} to "Zbójnicki algorytm dzieli dane między biednych, lecz wadliwa kopia napada także na mieszkańców. Odzyskaj kontrolę."
+    set {neo.d::4::name} to "Dnipro Neon"
+    set {neo.d::4::country} to "Ukraina"
+    set {neo.d::4::mob} to "Dron Mawki"
+    set {neo.d::4::boss} to "MAWKA-7"
+    set {neo.d::4::lore} to "Mawka z folkloru ukraińskiego / wyszywanka"
+    set {neo.d::4::x} to 120
+    set {neo.d::4::z} to -140
+    set {neo.d::4::az} to -104
+    set {neo.d::4::story} to "Mawka uwięziona w leśnej sieci nad Dniprem miesza wspomnienia ludzi z głosami maszyn. Uwolnij rdzeń lasu."
+    set {neo.d::5::name} to "Polesie-404"
+    set {neo.d::5::country} to "Białoruś"
+    set {neo.d::5::mob} to "Widmo Polesia"
+    set {neo.d::5::boss} to "LAZAWIK-404"
+    set {neo.d::5::lore} to "Łazawik / bagna Polesia i ornamenty"
+    set {neo.d::5::x} to -120
+    set {neo.d::5::z} to -60
+    set {neo.d::5::az} to -24
+    set {neo.d::5::story} to "Na mokradłach Polesia znikają sygnały. Łazawik pilnuje starego lasu, a jego kopia więzi operatorów."
+    set {neo.d::6::name} to "Boreal Node"
+    set {neo.d::6::country} to "Rosja"
+    set {neo.d::6::mob} to "Straznik Koscieja"
+    set {neo.d::6::boss} to "KOSCHEI-0"
+    set {neo.d::6::lore} to "Kościej / ludowe baśnie i drewniane wieże"
+    set {neo.d::6::x} to 120
+    set {neo.d::6::z} to -60
+    set {neo.d::6::az} to -24
+    set {neo.d::6::story} to "Kościej ukrył kopię własnej świadomości w zaszyfrowanym węźle. Zniszcz jego straż i otwórz skarbiec."
+    set {neo.d::7::name} to "Triglav Arc"
+    set {neo.d::7::country} to "Słowenia"
+    set {neo.d::7::mob} to "Dron Zlatoroga"
+    set {neo.d::7::boss} to "ZLATOROG-X"
+    set {neo.d::7::lore} to "Zlatorog / Alpy Julijskie"
+    set {neo.d::7::x} to -120
+    set {neo.d::7::z} to 20
+    set {neo.d::7::az} to 56
+    set {neo.d::7::story} to "Zlatorog strzeże kryształowego reaktora. Złodzieje danych wypaczyli jego oprogramowanie; przywróć równowagę."
+    set {neo.d::8::name} to "Adria Neon"
+    set {neo.d::8::country} to "Chorwacja"
+    set {neo.d::8::mob} to "Widmo Mory"
+    set {neo.d::8::boss} to "MORA-9"
+    set {neo.d::8::lore} to "Mora / adriatyckie kamienne miasta"
+    set {neo.d::8::x} to 120
+    set {neo.d::8::z} to 20
+    set {neo.d::8::az} to 56
+    set {neo.d::8::story} to "Sieć Mory przechwytuje sny mieszkańców adriatyckiego portu. Przerwij transmisję i odzyskaj rdzeń snu."
+    set {neo.d::9::name} to "Mostar Mesh"
+    set {neo.d::9::country} to "Bośnia i Hercegowina"
+    set {neo.d::9::mob} to "Widmo Wili"
+    set {neo.d::9::boss} to "VILA-MESH"
+    set {neo.d::9::lore} to "Wile / Stari Most i wielokulturowe dziedzictwo"
+    set {neo.d::9::x} to -120
+    set {neo.d::9::z} to 100
+    set {neo.d::9::az} to 136
+    set {neo.d::9::story} to "Most łączy dwie części miasta, lecz wirus rozciął ich komunikację. Ocal most danych przed widmem Wili."
+    set {neo.d::10::name} to "Dunav Core"
+    set {neo.d::10::country} to "Serbia"
+    set {neo.d::10::mob} to "Dron Zmaja"
+    set {neo.d::10::boss} to "ZMAJ-CORE"
+    set {neo.d::10::lore} to "Zmaj / naddunajskie twierdze"
+    set {neo.d::10::x} to -40
+    set {neo.d::10::z} to 100
+    set {neo.d::10::az} to 136
+    set {neo.d::10::story} to "Zmaj pilnuje zapór Dunaju. Jego drony uznały cywilów za intruzów. Przywróć dostęp do sieci wodnej."
+    set {neo.d::11::name} to "Lovcen Vault"
+    set {neo.d::11::country} to "Czarnogóra"
+    set {neo.d::11::mob} to "Straznik Lovcen"
+    set {neo.d::11::boss} to "VILA-VAULT"
+    set {neo.d::11::lore} to "Wile / góry Lovćen i kamienne domy"
+    set {neo.d::11::x} to 40
+    set {neo.d::11::z} to 100
+    set {neo.d::11::az} to 136
+    set {neo.d::11::story} to "W górskim skarbcu duchy pilnują pamięci wspólnot. Awaria kopii strażnika odcięła archiwum Lovćen."
+    set {neo.d::12::name} to "Ohrid Pulse"
+    set {neo.d::12::country} to "Macedonia Północna"
+    set {neo.d::12::mob} to "Widmo Jeziora"
+    set {neo.d::12::boss} to "SAMOVILA-PULSE"
+    set {neo.d::12::lore} to "Samowiły / jezioro Ochrydzkie i ceramika"
+    set {neo.d::12::x} to 120
+    set {neo.d::12::z} to 100
+    set {neo.d::12::az} to 136
+    set {neo.d::12::story} to "Echo z jeziora Ochrydzkiego unieruchamia nadajniki. Samowiła w systemie wodnym wymaga odzyskania rdzenia."
+    set {neo.d::13::name} to "Kukeri Zero"
+    set {neo.d::13::country} to "Bułgaria"
+    set {neo.d::13::mob} to "Dron Maski"
+    set {neo.d::13::boss} to "KUKER-ZERO"
+    set {neo.d::13::lore} to "Kukeri i samodiwy / maski obrzędowe"
+    set {neo.d::13::x} to -40
+    set {neo.d::13::z} to 20
+    set {neo.d::13::az} to 56
+    set {neo.d::13::story} to "Maski Kukeri miały odpędzać zło. Korporacja zamieniła je w drony. Rozbij wadliwą pętlę i zamknij kampanię."
+function neoInit(p: player):
+    set {_u} to uuid of {_p}
+    if {neo.p::%{_u}%::level} is not set:
+        set {neo.p::%{_u}%::level} to 1
+        set {neo.p::%{_u}%::xp} to 0
+        set {neo.p::%{_u}%::credits} to 100
+        set {neo.p::%{_u}%::district} to 1
+        set {neo.p::%{_u}%::kills} to 0
+        set {neo.p::%{_u}%::class} to "brak"
+        give stone sword to {_p}
+        give shield to {_p}
+        give 16 bread to {_p}
+        send "&3NEOSLAV &8| &fWybierz klasę: /klasa. Potem /misja i /polowanie." to {_p}
+
+function neoXP(p: player, n: number):
+    set {_u} to uuid of {_p}
+    add {_n} to {neo.p::%{_u}%::xp}
+    set {_need} to {neo.p::%{_u}%::level} * 100
+    while {neo.p::%{_u}%::xp} >= {_need}:
+        remove {_need} from {neo.p::%{_u}%::xp}
+        add 1 to {neo.p::%{_u}%::level}
+        add 25 to {neo.p::%{_u}%::credits}
+        send "&bAWANS! &fPoziom %{neo.p::%{_u}%::level}% | +25 kredytów" to {_p}
+        set {_need} to {neo.p::%{_u}%::level} * 100
+
+function neoTravel(p: player, n: number, arena: boolean):
+    set {_x} to {neo.d::%{_n}%::x}
+    set {_z} to {neo.d::%{_n}%::z}
+    if {_arena} is true:
+        set {_z} to {neo.d::%{_n}%::az}
+    set {_w} to world "world"
+    teleport {_p} to location({_x} + 0.5, 64, {_z} + 0.5, {_w})
+
+on join:
+    neoInit(player)
+    send "&3NEOSLAV 2099 &8| &f/neo — menu tekstowe" to player
+
+on respawn:
+    set respawn location to location(0.5, 64, 0.5, world "world")
+
+command /neo:
+    executable by: players
+    trigger:
+        send "&3&lNEOSLAV 2099 &8| &dSŁOWIAŃSKI CYBERPUNK"
+        send "&b/klasa &7wybór klasy | &b/profil &7statystyki"
+        send "&b/mapa &7dzielnice | &b/dzielnica <id> &7podróż"
+        send "&b/misja &7kampania | &b/polowanie &7walka | &b/boss &7strażnik"
+        send "&b/implant &7zdolność | &b/sklep &7ekwipunek | &b/hub &7powrót"
+        send "&b/gildia &7wspólnota | &b/dajkredyty <gracz> <kwota> &7handel"
+        send "&b/kontrakt <id> &7endgame | &b/rdzenie &7kolekcja | &b/archiwum <id> &7fabuła"
+
+command /klasa [<text>]:
+    executable by: players
+    trigger:
+        neoInit(player)
+        set {_u} to uuid of player
+        if arg-1 is not set:
+            send "&b/klasa grom &7— Gromowładny (Perun): ofensywa"
+            send "&b/klasa cien &7— Cień (Weles): mobilność"
+            send "&b/klasa splot &7— Splot (Mokosz): leczenie"
+            send "&b/klasa tarcza &7— Tarcza (Strażnik): obrona"
+            stop
+        if {neo.p::%{_u}%::class} is not "brak":
+            send "&cKlasa jest już wybrana."
+            stop
+        if arg-1 is "grom" or arg-1 is "cien" or arg-1 is "splot" or arg-1 is "tarcza":
+            set {neo.p::%{_u}%::class} to arg-1
+            send "&aImplant zainstalowany: %arg-1%. Użyj /implant."
+        else:
+            send "&cNieznana klasa. /klasa"
+
+command /implant:
+    executable by: players
+    cooldown: 35 seconds
+    cooldown message: &cImplant ładuje się.
+    trigger:
+        set {_u} to uuid of player
+        set {_c} to {neo.p::%{_u}%::class}
+        if {_c} is "grom":
+            apply strength 2 to player for 8 seconds
+        else if {_c} is "cien":
+            apply speed 2 to player for 12 seconds
+        else if {_c} is "splot":
+            heal player by 4 hearts
+            apply regeneration 1 to player for 8 seconds
+        else if {_c} is "tarcza":
+            apply resistance 2 to player for 10 seconds
+        else:
+            send "&cNajpierw /klasa."
+            stop
+        send "&dImplant aktywny: %{_c}%"
+
+command /profil:
+    executable by: players
+    trigger:
+        neoInit(player)
+        set {_u} to uuid of player
+        set {_need} to {neo.p::%{_u}%::level} * 100
+        send "&3PROFIL // %player%"
+        send "&fKlasa: &b%{neo.p::%{_u}%::class}% &7| Poziom: &b%{neo.p::%{_u}%::level}%"
+        send "&fXP: &b%{neo.p::%{_u}%::xp}%/%{_need}% &7| Kredyty: &e%{neo.p::%{_u}%::credits}%"
+        send "&fWęzeł kampanii: &b%{neo.p::%{_u}%::district}% / 13"
+
+command /mapa:
+    executable by: players
+    trigger:
+        loop 13 times:
+            set {_i} to loop-number
+            send "&b%{_i}%. &f%{neo.d::%{_i}%::name}% &7— %{neo.d::%{_i}%::country}%"
+        send "&7/dzielnica <1-13> | /hub"
+
+command /dzielnica <integer>:
+    executable by: players
+    cooldown: 5 seconds
+    trigger:
+        if arg-1 < 1 or arg-1 > 13:
+            send "&cZakres 1-13."
+            stop
+        neoTravel(player, arg-1, false)
+        send "&b%{neo.d::%arg-1%::name}% &7— %{neo.d::%arg-1%::lore}%"
+
+command /hub:
+    executable by: players
+    cooldown: 5 seconds
+    trigger:
+        teleport player to location(0.5, 64, 0.5, world "world")
+
+command /misja:
+    executable by: players
+    trigger:
+        neoInit(player)
+        set {_u} to uuid of player
+        set {_i} to {neo.p::%{_u}%::district}
+        if {_i} > 13:
+            send "&dKAMPANIA UKOŃCZONA. Odzyskano 13 rdzeni. /kontrakt <1-13>"
+            stop
+        send "&3WĘZEŁ %{_i}% // %{neo.d::%{_i}%::name}%"
+        send "&7%{neo.d::%{_i}%::lore}%"
+        send "&f%{neo.d::%{_i}%::story}%"
+        send "&fOczyść sieć z 3 jednostek: &b%{neo.p::%{_u}%::kills}%/3"
+        send "&fNastępnie pokonaj &d%{neo.d::%{_i}%::boss}% &fi odzyskaj rdzeń."
+        send "&7/polowanie, następnie /boss."
+
+command /polowanie:
+    executable by: players
+    cooldown: 12 seconds
+    trigger:
+        set {_u} to uuid of player
+        set {_i} to {neo.p::%{_u}%::district}
+        if {neo.p::%{_u}%::class} is "brak":
+            send "&cNajpierw wybierz klasę."
+            stop
+        if {_i} > 13:
+            send "&aKampania ukończona. /kontrakt <1-13>"
+            stop
+        if {neo.p::%{_u}%::kills} >= 3:
+            send "&eWykonano polowanie. Użyj /boss."
+            stop
+        neoTravel(player, {_i}, true)
+        execute console command "minecraft:execute in minecraft:overworld run function neoslav:encounter/hunt_%{_i}%"
+        send "&cWspólna arena. Pokonaj jednostki; gdy ich zabraknie, ponów /polowanie."
+
+command /boss:
+    executable by: players
+    cooldown: 15 seconds
+    trigger:
+        set {_u} to uuid of player
+        set {_i} to {neo.p::%{_u}%::district}
+        if {_i} > 13:
+            send "&aKampania ukończona. /kontrakt <1-13>"
+            stop
+        if {neo.p::%{_u}%::kills} < 3:
+            send "&cNajpierw /polowanie (3 jednostki)."
+            stop
+        neoTravel(player, {_i}, true)
+        execute console command "minecraft:execute in minecraft:overworld run function neoslav:encounter/boss_%{_i}%"
+        send "&dBoss: %{neo.d::%{_i}%::boss}%"
+
+on death:
+    if victim is a player:
+        stop
+    if attacker is not a player:
+        stop
+    set {_p} to attacker
+    set {_u} to uuid of {_p}
+    set {_i} to {neo.p::%{_u}%::district}
+    if {_i} is not set:
+        stop
+    if {_i} > 13:
+        set {_c} to {neo.p::%{_u}%::contract}
+        if {_c} is not set:
+            stop
+        if name of victim is {neo.d::%{_c}%::mob}:
+            add 1 to {neo.p::%{_u}%::contractkills}
+            if {neo.p::%{_u}%::contractkills} >= 3:
+                add 30 to {neo.p::%{_u}%::credits}
+                neoXP({_p}, 50)
+                delete {neo.p::%{_u}%::contract}
+                delete {neo.p::%{_u}%::contractkills}
+                send "&aKontrakt ukończony: +30 kredytów, +50 XP." to {_p}
+            else:
+                send "&aKontrakt: %{neo.p::%{_u}%::contractkills}%/3" to {_p}
+        stop
+    if name of victim is {neo.d::%{_i}%::mob}:
+        if {neo.p::%{_u}%::kills} < 3:
+            add 1 to {neo.p::%{_u}%::kills}
+            add 15 to {neo.p::%{_u}%::credits}
+            neoXP({_p}, 35)
+            send "&aJednostka usunięta: %{neo.p::%{_u}%::kills}%/3 &7(+15 kredytów)" to {_p}
+    else if name of victim is {neo.d::%{_i}%::boss}:
+        if {neo.p::%{_u}%::kills} >= 3:
+            set {_reward} to 75 + {_i} * 15
+            add {_reward} to {neo.p::%{_u}%::credits}
+            neoXP({_p}, 120 + {_i} * 20)
+            set {neo.p::%{_u}%::relic::%{_i}%} to true
+            add 1 to {neo.p::%{_u}%::district}
+            set {neo.p::%{_u}%::kills} to 0
+            send "&dRDZEŃ ODZYSKANY! &e+%{_reward}% kredytów. &7/misja" to {_p}
+            execute console command "minecraft:give %name of {_p}% minecraft:amethyst_shard[minecraft:item_model=""neoslav:relic_%{_i}%""] 1"
+            neoTravel({_p}, {_i}, false)
+
+command /sklep [<text>]:
+    executable by: players
+    trigger:
+        set {_u} to uuid of player
+        if arg-1 is not set:
+            send "&3SKLEP // /sklep <kod>"
+            send "&bprowiant &716 chleba: 15 | &bostrze &7żelazny miecz: 90"
+            send "&bpancerz &7żelazna klata: 140 | &bdiament &7diamentowy miecz: 350"
+            send "&bnether &7netherytowy miecz: 900 | &bleczenie &7złote jabłko: 65"
+            stop
+        if arg-1 is "prowiant":
+            set {_cost} to 15
+            set {_item} to 16 bread
+        else if arg-1 is "ostrze":
+            set {_cost} to 90
+            set {_item} to iron sword
+        else if arg-1 is "pancerz":
+            set {_cost} to 140
+            set {_item} to iron chestplate
+        else if arg-1 is "diament":
+            set {_cost} to 350
+            set {_item} to diamond sword
+        else if arg-1 is "nether":
+            set {_cost} to 900
+            set {_item} to netherite sword
+        else if arg-1 is "leczenie":
+            set {_cost} to 65
+            set {_item} to golden apple
+        else:
+            send "&cNieznany produkt. /sklep"
+            stop
+        if {neo.p::%{_u}%::credits} < {_cost}:
+            send "&cBrak kredytów."
+            stop
+        if player's inventory has enough space for {_item}:
+            remove {_cost} from {neo.p::%{_u}%::credits}
+            give {_item} to player
+            send "&aZakupiono %arg-1% za %{_cost}% kredytów."
+        else:
+            send "&cBrak miejsca w ekwipunku."
+
+command /dajkredyty <player> <integer>:
+    executable by: players
+    trigger:
+        if arg-1 is player:
+            stop
+        if arg-2 < 1 or arg-2 > 10000:
+            send "&cKwota 1-10000."
+            stop
+        set {_u} to uuid of player
+        set {_v} to uuid of arg-1
+        if {neo.p::%{_u}%::credits} < arg-2:
+            send "&cBrak środków."
+            stop
+        remove arg-2 from {neo.p::%{_u}%::credits}
+        add arg-2 to {neo.p::%{_v}%::credits}
+        send "&aPrzelew wykonany: %arg-2%."
+        send "&aOtrzymano %arg-2% kredytów od %player%." to arg-1
+
+command /gildia [<text>] [<text>]:
+    executable by: players
+    trigger:
+        set {_u} to uuid of player
+        if arg-1 is not set:
+            send "&3GILDIA // /gildia zaloz <nazwa>, /gildia dolacz <nazwa>, /gildia opusc"
+            send "&7Gildia otwarta, bez wspólnego banku. Twoja: %{neo.p::%{_u}%::guild}%"
+            stop
+        if arg-1 is "opusc":
+            delete {neo.p::%{_u}%::guild}
+            send "&aOpuszczono gildię."
+            stop
+        if arg-2 is not set:
+            send "&cPodaj nazwę gildii."
+            stop
+        if {neo.p::%{_u}%::guild} is set:
+            send "&cNajpierw opuść obecną gildię."
+            stop
+        set {_g} to lowercase arg-2
+        if length of {_g} > 16:
+            send "&cMaksymalnie 16 znaków."
+            stop
+        if {_g} does not match regex "[a-z0-9_]{3,16}":
+            send "&cNazwa: 3-16 znaków a-z, 0-9, _."
+            stop
+        if arg-1 is "zaloz":
+            if {neo.guild::%{_g}%} is set:
+                send "&cGildia istnieje."
+                stop
+            if {neo.p::%{_u}%::credits} < 100:
+                send "&cZałożenie kosztuje 100 kredytów."
+                stop
+            remove 100 from {neo.p::%{_u}%::credits}
+            set {neo.guild::%{_g}%} to true
+        else if arg-1 is "dolacz":
+            if {neo.guild::%{_g}%} is not set:
+                send "&cGildia nie istnieje."
+                stop
+        else:
+            stop
+        set {neo.p::%{_u}%::guild} to {_g}
+        send "&aDołączono do gildii %{_g}%."
+
+command /neoresetaren:
+    permission: neoslav.admin
+    trigger:
+        execute console command "minecraft:execute in minecraft:overworld run function neoslav:encounter/cleanup"
+        send "&aWyczyszczono załadowane areny."
+
+on right click on villager:
+    cancel event
+    send "&3TERMINAL // &f/misja &7| &f/sklep &7| &f/mapa" to player
+
+command /kontrakt <integer>:
+    executable by: players
+    cooldown: 12 seconds
+    trigger:
+        set {_u} to uuid of player
+        if {neo.p::%{_u}%::district} <= 13:
+            send "&cNajpierw ukończ 13 węzłów kampanii."
+            stop
+        if arg-1 < 1 or arg-1 > 13:
+            send "&cWybierz 1-13."
+            stop
+        if {neo.p::%{_u}%::contract} is not arg-1:
+            set {neo.p::%{_u}%::contract} to arg-1
+            set {neo.p::%{_u}%::contractkills} to 0
+        neoTravel(player, arg-1, true)
+        execute console command "minecraft:execute in minecraft:overworld run function neoslav:encounter/hunt_%arg-1%"
+        send "&bKontrakt: wyeliminuj 3 jednostki. /kontrakt %arg-1% ponawia falę."
+
+command /rdzenie:
+    executable by: players
+    trigger:
+        set {_u} to uuid of player
+        send "&3ARCHIWUM RDZENI"
+        loop 13 times:
+            set {_i} to loop-number
+            if {neo.p::%{_u}%::relic::%{_i}%} is true:
+                send "&a[+] %{neo.d::%{_i}%::name}%"
+            else:
+                send "&7[-] %{neo.d::%{_i}%::name}%"
+
+command /archiwum <integer>:
+    executable by: players
+    trigger:
+        if arg-1 < 1 or arg-1 > 13:
+            send "&cZakres 1-13."
+            stop
+        send "&b%{neo.d::%arg-1%::name}% &7| %{neo.d::%arg-1%::country}%"
+        send "&7%{neo.d::%arg-1%::lore}%"
+        send "&f%{neo.d::%arg-1%::story}%"
+
+on break:
+    if player does not have permission "neoslav.admin":
+        cancel event
+
+on place:
+    if player does not have permission "neoslav.admin":
+        cancel event
