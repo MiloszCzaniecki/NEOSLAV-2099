@@ -6,6 +6,8 @@ Słowiański cyberpunk MMORPG dla Minecraft Java Edition, z 13 dzielnicami, czte
 
 **Status: 0.1.0-alpha — częściowy import na GitHub.** Oryginalna paczka NEOSLAV-2099-alpha.zip (120 plików) zawiera też generator miasta i resource pack. Samo pobranie bieżącego repozytorium nie wystarczy do uruchomienia pełnej gry. Poniżej opisano uruchomienie z pełnego ZIP-a oraz uzupełnienie repozytorium. Silnik gry i pluginy pobiera się oddzielnie. Nie przeprowadzono jeszcze testów w działającym Minecraft.
 
+> **MCServerHost / błąd gamerule:** Jeśli konsola pokazuje Paper 26.4, hosting wybrał inną wersję niż wymagana. Ustaw Paper 1.21.4 i Java 21 na świeżym świecie. Jest też eksperymentalny hotfix generatora 26.4, ale nie pełnego RPG. [Instrukcja naprawy](docs/MCServerHost.md).
+
 ## 1. Wymagania
 
 | Element | Wersja / ustawienie |
