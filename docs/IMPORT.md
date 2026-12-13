@@ -1,17 +1,35 @@
-# Import oryginalnej paczki
+# Dokończenie importu oryginalnej paczki
 
-Repozytorium nie jest jeszcze pełną paczką serwerową. Oryginalny ZIP ma 120 plików. Pobierz NEOSLAV-2099-alpha.zip z rozmowy, a następnie w GitHub Codespaces otwartym na gałęzi feature/alpha-import prześlij ZIP do głównego katalogu repozytorium.
+Oryginalny NEOSLAV-2099-alpha.zip z rozmowy zawiera 120 plików. Repozytorium na tym etapie jest częściowym importem. Nie używaj GitHubowego Download ZIP jako zamiennika oryginału.
 
-Uruchom:
+1. Otwórz repozytorium w Codespaces lub sklonuj lokalnie. Po zmergowaniu PR #1 przejdź na aktualny main i utwórz osobny branch:
+
 ```bash
-python3 tools/import_alpha.py NEOSLAV-2099-alpha.zip
-python3 tools/validate.py
-git add .
-git status --short
-git commit -m "Import complete NEOSLAV 0.1.0-alpha archive"
-git push origin HEAD
+git switch main
+git pull --ff-only
+git switch -c feature/complete-alpha-import
 ```
 
-Importer sprawdza sumę SHA-256 oryginału, liczbę plików i ścieżki. Nadpisuje celowo pliki zaimportowane częściowo, w tym README. Zachowuje nowe narzędzia, roadmapę i .gitignore. Nie wypakowuje niezweryfikowanego archiwum. Git add nie powinno dodawać oryginalnego ZIP-a, ponieważ jest ignorowany.
+2. Umieść oryginalny NEOSLAV-2099-alpha.zip w głównym katalogu repozytorium. Nie commituj samego archiwum. Importer wymaga Pythona 3.9 lub nowszego.
+3. Wykonaj:
 
-Przed uruchomieniem serwera przejdź wszystkie testy z TESTY.md. Nie kopiuj ustawień sieci hostingu w ciemno; zachowaj port przypisany przez Craftlands. Na razie brak automatycznego wdrożenia i dostępu do hostingu.
+```bash
+python3 tools/import_alpha.py NEOSLAV-2099-alpha.zip
+git restore -- README.md
+python3 tools/validate.py
+git add -A
+git status --short
+```
+
+Na Windowsie w razie potrzeby zastąp python3 przez py -3.
+
+Importer sprawdza SHA-256, liczbę 120 plików oraz bezpieczne ścieżki. Rozpakowuje oryginalne wersje plików i nadpisuje częściowy import, w tym README. Polecenie git restore zachowuje rozszerzoną instrukcję uruchamiania z main. Oryginalny README można przejrzeć w ZIP-ie. Zanim zatwierdzisz zmiany, sprawdź różnice (również kod RPG i konfigurację), wynik walidacji oraz brak danych prywatnych.
+
+4. Jeśli walidacja przejdzie i zawartość jest prawidłowa, wykonaj:
+
+```bash
+git commit -m "Import complete NEOSLAV alpha archive"
+git push -u origin HEAD
+```
+
+Utwórz Pull Request do main. W nim zaktualizuj status kompletności w README i ROADMAP. Walidacja statyczna nie zastępuje testu na Paper. Nie otwieraj serwera publicznie, dopóki testy z TESTY.md nie zostaną wykonane.
