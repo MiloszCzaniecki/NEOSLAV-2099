@@ -185,11 +185,19 @@ command /klasa [<text>]:
         if {neo.p::%{_u}%::class} is not "brak":
             send "&cKlasa jest już wybrana."
             stop
-        if arg-1 is "grom" or arg-1 is "cien" or arg-1 is "splot" or arg-1 is "tarcza":
-            set {neo.p::%{_u}%::class} to arg-1
-            send "&aImplant zainstalowany: %arg-1%. Użyj /implant."
+        if arg-1 is "grom":
+            set {_selected} to "grom"
+        else if arg-1 is "cien":
+            set {_selected} to "cien"
+        else if arg-1 is "splot":
+            set {_selected} to "splot"
+        else if arg-1 is "tarcza":
+            set {_selected} to "tarcza"
         else:
             send "&cNieznana klasa. /klasa"
+            stop
+        set {neo.p::%{_u}%::class} to {_selected}
+        send "&aImplant zainstalowany: %{_selected}%. Użyj /implant."
 
 command /implant:
     executable by: players
@@ -235,7 +243,10 @@ command /dzielnica <integer>:
     executable by: players
     cooldown: 5 seconds
     trigger:
-        if arg-1 < 1 or arg-1 > 13:
+        if arg-1 < 1:
+            send "&cZakres 1-13."
+            stop
+        if arg-1 > 13:
             send "&cZakres 1-13."
             stop
         neoTravel(player, arg-1, false)
@@ -387,7 +398,10 @@ command /dajkredyty <player> <integer>:
     trigger:
         if arg-1 is player:
             stop
-        if arg-2 < 1 or arg-2 > 10000:
+        if arg-2 < 1:
+            send "&cKwota 1-10000."
+            stop
+        if arg-2 > 10000:
             send "&cKwota 1-10000."
             stop
         set {_u} to uuid of player
@@ -422,7 +436,7 @@ command /gildia [<text>] [<text>]:
         if length of {_g} > 16:
             send "&cMaksymalnie 16 znaków."
             stop
-        if {_g} does not match regex "[a-z0-9_]{3,16}":
+        if {_g} does not match "[a-z0-9_]{3,16}":
             send "&cNazwa: 3-16 znaków a-z, 0-9, _."
             stop
         if arg-1 is "zaloz":
@@ -461,7 +475,10 @@ command /kontrakt <integer>:
         if {neo.p::%{_u}%::district} <= 13:
             send "&cNajpierw ukończ 13 węzłów kampanii."
             stop
-        if arg-1 < 1 or arg-1 > 13:
+        if arg-1 < 1:
+            send "&cWybierz 1-13."
+            stop
+        if arg-1 > 13:
             send "&cWybierz 1-13."
             stop
         if {neo.p::%{_u}%::contract} is not arg-1:
@@ -486,7 +503,10 @@ command /rdzenie:
 command /archiwum <integer>:
     executable by: players
     trigger:
-        if arg-1 < 1 or arg-1 > 13:
+        if arg-1 < 1:
+            send "&cZakres 1-13."
+            stop
+        if arg-1 > 13:
             send "&cZakres 1-13."
             stop
         send "&b%{neo.d::%arg-1%::name}% &7| %{neo.d::%arg-1%::country}%"
